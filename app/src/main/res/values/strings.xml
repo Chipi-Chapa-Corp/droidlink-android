@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DroidLink</string>
+    <string name="remote_service_channel_name">Remote connection</string>
+    <string name="remote_service_channel_description">Keeps DroidLink available on the local network.</string>
+    <string name="remote_service_notification_title">DroidLink is running</string>
+    <string name="remote_service_notification_text">Remote connection is available on this network.</string>
+</resources>
